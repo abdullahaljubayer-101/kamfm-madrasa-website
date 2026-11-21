@@ -7,6 +7,8 @@
 
 A complete website with an admin panel for **কাশিমারী আদর্শ মহিলা ফাজিল মাদ্রাসা** (Kashimari Adarsha Mohila Fazil Madrasa), built with **PHP, MySQL and Bootstrap**. The whole interface is in **Bangla**. 🇧🇩
 
+> 🔁 I set up the same system for another madrasa too: [bndugdm](https://github.com/abdullahaljubayer-101/bndugdm).
+
 The public site gives students, parents and visitors everything about the institution in one place: notices, events, results, routines, teachers and admission info. Staff can update all of it from the admin panel without touching any code.
 
 ---
