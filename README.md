@@ -7,7 +7,7 @@
 
 A complete website with an admin panel for **কাশিমারী আদর্শ মহিলা ফাজিল মাদ্রাসা** (Kashimari Adarsha Mohila Fazil Madrasa), built with **PHP, MySQL and Bootstrap**. The whole interface is in **Bangla**. 🇧🇩
 
-> 🔁 I set up the same system for another madrasa too: [bndugdm](https://github.com/abdullahaljubayer-101/bndugdm).
+> 🔁 I set up the same system for another madrasa too: [bndugdm-madrasa-website](https://github.com/abdullahaljubayer-101/bndugdm-madrasa-website).
 
 The public site gives students, parents and visitors everything about the institution in one place: notices, events, results, routines, teachers and admission info. Staff can update all of it from the admin panel without touching any code.
 
@@ -44,7 +44,7 @@ The public site gives students, parents and visitors everything about the instit
 1. Clone the repo into your web server's root (XAMPP, MAMP or shared hosting):
 
    ```bash
-   git clone https://github.com/abdullahaljubayer-101/kamfm.git
+   git clone https://github.com/abdullahaljubayer-101/kamfm-madrasa-website.git
    ```
 
 2. Create your `.env` from the example and fill in your own values:
@@ -75,7 +75,7 @@ The public site gives students, parents and visitors everything about the instit
 ## 📁 Project structure
 
 ```text
-kamfm/
+kamfm-madrasa-website/
 ├── index.php              # Home page
 ├── notice.php, event.php, result.php, routine.php, gallery.php, ...
 ├── DB.php                 # MySQL connection (reads credentials from .env)
