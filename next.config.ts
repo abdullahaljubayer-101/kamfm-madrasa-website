@@ -8,6 +8,7 @@ const config: NextConfig = {
   output: "export",
   trailingSlash: true,
   agentRules: false,
+  experimental: { agentUpgrade: false },
   basePath,
   env: { NEXT_PUBLIC_BASE_PATH: basePath },
 };
